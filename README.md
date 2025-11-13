@@ -12,6 +12,7 @@
 ![CDK](https://img.shields.io/badge/-CDK-333?style=flat&logo=amazon-aws)
 ![Helm](https://img.shields.io/badge/-Helm-333?style=flat&logo=helm)
 ![Golang](https://img.shields.io/badge/-Golang-333?style=flat&logo=go)
+![Python](https://img.shields.io/badge/-Python-333?style=flat&logo=python)
 ![GitLab CI](https://img.shields.io/badge/-GitLab%20CI-333?style=flat&logo=gitlab)
 ![Docker](https://img.shields.io/badge/-Docker-333?style=flat&logo=docker)
 ![Django](https://img.shields.io/badge/-Django-333?style=flat&logo=django)
@@ -20,6 +21,10 @@
 ![Trivy](https://img.shields.io/badge/-Trivy-333?style=flat&logo=aqua-security)
 ![Gitleaks](https://img.shields.io/badge/-Gitleaks-333?style=flat&logo=github)
 ![Sops](https://img.shields.io/badge/-Sops-333?style=flat&logo=mozilla)
+![Node.js](https://img.shields.io/badge/-Node.js-333?style=flat&logo=node.js)
+![Next.js](https://img.shields.io/badge/-Next.js-333?style=flat&logo=next.js)
+![Tailwind](https://img.shields.io/badge/-Tailwind-333?style=flat&logo=tailwindcss)
+![Daisy UI](https://img.shields.io/badge/-DaisyUI-333?style=flat&logo=daisyui)
 
 ## GitHub Stats
 
