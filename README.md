@@ -36,13 +36,13 @@
 
 ## Projects
 
+### [Fraemwork](https://github.com/very-doge-wow/framework)
+
+Video editing software, written in Rust for performance and 100% agentically coded.
+
 ### [stella](https://github.com/very-doge-wow/stella)
 
 Stella is a tool for automatically creating Helm chart documentation from the chart's metadata.
-
-### [amazify](https://github.com/very-doge-wow/amazify)
-
-Flask app for automatically migrating Amazon Music playlists to Spotify.
 
 ## Connect with Me
 
