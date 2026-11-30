@@ -36,7 +36,7 @@
 
 ## Projects
 
-### [Fraemwork](https://github.com/very-doge-wow/framework)
+### [Framework](https://github.com/very-doge-wow/framework)
 
 Video editing software, written in Rust for performance and 100% agentically coded.
 
